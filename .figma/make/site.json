@@ -1,0 +1,11 @@
+{
+  "title": "Portifólio Andréa França",
+  "description": "Apresenta a trajetória, habilidades e projetos de Andréa França em desenvolvimento full stack e gestão de TI, facilitando contatos profissionais e oportunidades.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
