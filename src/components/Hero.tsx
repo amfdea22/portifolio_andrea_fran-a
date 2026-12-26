@@ -1,3 +1,4 @@
+import { assetUrl } from "../data/portfolio";
 import Icon from "./Icon";
 
 export default function Hero() {
@@ -9,13 +10,13 @@ export default function Hero() {
       <div className="container hero-content">
         <div className="hero-portrait">
           <picture>
-            <source srcSet="/images/andrea-portrait-dark.webp" type="image/webp" />
+            <source srcSet={assetUrl("images/andrea-portrait-dark.webp")} type="image/webp" />
             <img
               alt="Retrato profissional de Andréa do Monte França usando camisa turquesa"
               decoding="async"
               fetchPriority="high"
               height={158}
-              src="/images/andrea-portrait-dark.jpg"
+              src={assetUrl("images/andrea-portrait-dark.jpg")}
               width={158}
             />
           </picture>

@@ -1,6 +1,9 @@
 import type { IconName } from "../components/Icon";
 
-export const CV_PATH = "/CV-Andrea-do-Monte-Franca.pdf";
+export const assetUrl = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
+
+export const CV_PATH = assetUrl("CV-Andrea-do-Monte-Franca.pdf");
 export const CV_FILENAME = "CV-Andrea-do-Monte-Franca.pdf";
 
 export const CONTACT_EMAIL = "andreafranca422@gmail.com";
@@ -102,8 +105,8 @@ export const projects: Project[] = [
     highlight: "Reestruturação de queries e índices reduziu em 30% o tempo de resposta na recepção.",
     tags: ["Python", "FastAPI & Django", "MySQL", "ETL & Pandas", "Docker Compose", "Segurança de Dados (LGPD)"],
     image: {
-      src: "/images/medlab-mobile-mockup.webp",
-      fallbackSrc: "/images/medlab-mobile-mockup.png",
+      src: assetUrl("images/medlab-mobile-mockup.webp"),
+      fallbackSrc: assetUrl("images/medlab-mobile-mockup.png"),
       alt: "Interface mobile do sistema MEDLAB com busca de exames, área do paciente e agendamento",
       caption: "Interface mobile · Portal MEDLAB",
       width: 1600,
@@ -122,8 +125,8 @@ export const projects: Project[] = [
     highlight: "Simulador interativo de renda passiva e painel consolidado de carteira de FIIs.",
     tags: ["JavaScript", "HTML5 / CSS3", "Dados B3", "Simulador Financeiro", "UI Responsiva"],
     image: {
-      src: "/images/rendup-homepage.webp",
-      fallbackSrc: "/images/rendup-homepage.png",
+      src: assetUrl("images/rendup-homepage.webp"),
+      fallbackSrc: assetUrl("images/rendup-homepage.png"),
       alt: "Página inicial do RendUP, plataforma de investimentos em FIIs e renda passiva",
       caption: "Interface web · RendUP",
       landscape: true,
@@ -143,8 +146,8 @@ export const projects: Project[] = [
     highlight: "Jornada completa de pedidos, reservas online e fidelização em interface responsiva.",
     tags: ["JavaScript", "HTML5 / CSS3", "Carrinho de Compras", "Reservas Online", "UI Responsiva"],
     image: {
-      src: "/images/devcafe-homepage.webp",
-      fallbackSrc: "/images/devcafe-homepage.png",
+      src: assetUrl("images/devcafe-homepage.webp"),
+      fallbackSrc: assetUrl("images/devcafe-homepage.png"),
       alt: "Página inicial do DevCafé Premium com cardápio digital e vitrine de cafés",
       caption: "Interface web · DevCafé Premium",
       landscape: true,
@@ -165,8 +168,8 @@ export const projects: Project[] = [
       "Sanitização irreversível (Teste de Extração Zero) com conformidade LGPD, LAI e ISO/IEC 20889.",
     tags: ["IA & Regex", "LGPD & LAI", "OCR Integrado", "Auditoria SHA-256", "API REST", "Privacidade"],
     image: {
-      src: "/images/anonymizedocs-homepage.webp",
-      fallbackSrc: "/images/anonymizedocs-homepage.png",
+      src: assetUrl("images/anonymizedocs-homepage.webp"),
+      fallbackSrc: assetUrl("images/anonymizedocs-homepage.png"),
       alt: "Página inicial da plataforma ANONYMIZE para anonimização irreversível de documentos com IA",
       caption: "Interface web · ANONYMIZE",
       landscape: true,
@@ -187,8 +190,8 @@ export const projects: Project[] = [
       "Execução automatizada via MT5 IPC (< 10ms) com stream WebSocket em tempo real e auditoria append-only.",
     tags: ["Python", "FastAPI", "WebSockets", "MetaTrader 5", "Risk Manager", "Audit Trail"],
     image: {
-      src: "/images/hubfx-homepage.webp",
-      fallbackSrc: "/images/hubfx-homepage.png",
+      src: assetUrl("images/hubfx-homepage.webp"),
+      fallbackSrc: assetUrl("images/hubfx-homepage.png"),
       alt: "Página inicial da plataforma HubFX com sinais Forex em tempo real e execução automatizada no MetaTrader 5",
       caption: "Interface web · HubFX",
       landscape: true,
