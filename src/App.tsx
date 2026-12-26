@@ -195,6 +195,22 @@ const projects: Project[] = [
     },
     url: "https://rendup.site/",
   },
+  {
+    number: "03",
+    title: "DevCafé Premium",
+    label: "Cafeteria tech",
+    description:
+      "Experiência digital para uma cafeteria voltada à comunidade tech, com cardápio digital, busca de produtos, carrinho de compras, reservas de mesas e programa de fidelidade.",
+    tags: [],
+    featured: true,
+    image: {
+      src: "/images/devcafe-homepage.png",
+      alt: "Página inicial do DevCafé Premium com cardápio digital e vitrine de cafés",
+      caption: "Interface web · DevCafé Premium",
+      landscape: true,
+    },
+    url: "https://devcafepremium.netlify.app/",
+  },
 ];
 
 function SectionHeading({
