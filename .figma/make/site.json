@@ -1,11 +1,15 @@
 {
-  "title": "Portifólio Andréa França",
-  "description": "Apresenta a trajetória, habilidades e projetos de Andréa França em desenvolvimento full stack e gestão de TI, facilitando contatos profissionais e oportunidades.",
+  "title": "Portfólio — Andréa França | Full Stack & Gestão de TI",
+  "description": "Portfólio de Andréa do Monte França — Desenvolvedora Full Stack e Gestora de TI & Operações com mais de 12 anos de experiência. Python, FastAPI, Django, dados e Segurança de Dados (LGPD).",
+  "language": "pt-BR",
   "robots": {
-    "index": false
+    "index": true
+  },
+  "openGraph": {
+    "image": "/images/andrea-portrait-dark.jpg"
   },
   "accessibility": {
-    "addBypassLinks": false,
+    "addBypassLinks": true,
     "ignoreReducedMotion": false
   }
 }
